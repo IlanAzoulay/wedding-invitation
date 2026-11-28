@@ -1,3 +1,8 @@
+html {
+  color-scheme: only light;
+  background-color: #f5f0e8;
+}
+
 html, body {
   margin: 0;
   padding: 0;
@@ -32,7 +37,6 @@ button {
   --notebook-line-height: 27px;
 
   color: var(--main-color);
-  color-scheme: light only;
 }
 
 h1, h2, h3 {

@@ -36,13 +36,13 @@
                 <div class="label-and-text">
                     <label class="form-question">I am coming with...</label>
                     <div class="plus-ones-list">
-                        <div class="plus-one" v-for="(_, index) in answers.answerPlusOnes.response">
+                        <div class="plus-one" v-for="(_, index) in answers.answerPlusOnes.response" :key="index">
                             <textarea
                                 class="plus-one-textarea"
                                 :id="`plusOne${index}`"
                                 :placeholder=getPlaceholderName(index)
                                 :style="index > 0? 'margin-top: 1px;' : ''"
-                                v-model="answers.answerPlusOnes[index]"></textarea>
+                                v-model="answers.answerPlusOnes.response[index]"></textarea>
                             <div
                                 class="close-button"
                                 v-show="index > 0"
@@ -190,7 +190,6 @@ export default {
             return "Submit";
         },
         async onSubmit() {
-
             let has_error = false
             for (let _answer of Object.values(this.answers)) {
                 if (_answer.required && !_answer.response) {
@@ -202,18 +201,16 @@ export default {
             }
             if (has_error) { return }
 
-            return;
-            // TODO: Fix email sending with new values and template
-
+            let emailContent = this.createMessage()
             this.sending = true;
             emailjs.send(
                 this.config.public.emailjsServiceId,
                 this.config.public.emailjsTemplateId,
                 {
                     subject: "WEDDING",
-                    from_name: this.textAnswer.response,
+                    from_name: this.answers.answerName.response,
                     from_email: "Test email",
-                    message: "Radio answer: " + this.radioAnswer.response
+                    message: emailContent
                 },
                 this.config.public.emailjsPublicKey
             ).then((response) => {
@@ -228,6 +225,37 @@ export default {
                 this.sent = true;
                 this.success = false;
             });
+        },
+        createMessage() {
+            let message = "Name: " + this.answers.answerName.response;
+            message += "\nPlus ones: " + this.createPlusOnesString();
+
+            message += "\n\nArrival date: " + this.answers.answerArrivalDate.response;
+            message += "\nTransport from Porto to Quinta: " + this.answers.answerTransportIn.response;
+            message += "\nTransport away from Quinta: " + this.answers.answerTransportOut.response;
+
+            message += "\n\nPorto party: " + this.answers.answerPortoBefore.response;
+            message += "\nDinner: " + this.answers.answerDinner.response;
+            message += "\nBrunch: " + this.answers.answerBrunch.response;
+            message += "\nPorto chill day: " + this.answers.answerPortoAfter.response;
+
+            if (this.answers.additionalNotes.response) {
+                message += "\n\nMessage:\n" + this.answers.additionalNotes.response
+            }
+            return message
+        },
+        createPlusOnesString() {
+            let guestsText = "";
+            for (let _plusOne of this.answers.answerPlusOnes.response) {
+                if (_plusOne) {
+                    if (guestsText.length > 0) {
+                        guestsText += ", ";
+                    }
+                    guestsText += _plusOne;
+                }
+            }
+            if (guestsText.length > 0) { return guestsText }
+            return "none"
         },
         getPlaceholderName(index) {
             if (index < this.placeholderGuests.length) {

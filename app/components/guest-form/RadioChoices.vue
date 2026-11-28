@@ -34,9 +34,12 @@ export default {
         radioOptions: {type: Array, required: true},
         hasError: {type: Boolean, default: false}
     },
-    emits: ['update:modelValue'],
+    emits: ['update:modelValue', 'clear-error'],
     watch: {
-        picked(val) { this.$emit('update:modelValue', val) }
+        picked(val) {
+            this.$emit('update:modelValue', val)
+            this.$emit('clear-error')
+        }
     }
   }
 </script>

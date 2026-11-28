@@ -29,6 +29,7 @@
                     />
                     <textarea
                         id="guestname"
+                        v-on:input="answers.answerName.setError(false)"
                         v-model="answers.answerName.response"></textarea>
                 </div>
 
@@ -56,12 +57,14 @@
                     :radio-options="['July 8', 'July 9', 'July 10']"
                     :has-error="answers.answerArrivalDate.error"
                     v-model="answers.answerArrivalDate.response"
+                    @clear-error="answers.answerArrivalDate.setError(false)"
                 />
                 <radio-choices
                     labelText="I will be there for the party in Porto on July 8: "
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerPortoBefore.error"
                     v-model="answers.answerPortoBefore.response"
+                    @clear-error="answers.answerPortoBefore.setError(false)"
                 />
 
                 <radio-choices
@@ -69,6 +72,7 @@
                     :radio-options="['with the bus', 'on my own']"
                     :has-error="answers.answerTransportIn.error"
                     v-model="answers.answerTransportIn.response"
+                    @clear-error="answers.answerTransportIn.setError(false)"
                 />
 
                 <radio-choices
@@ -76,12 +80,14 @@
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerDinner.error"
                     v-model="answers.answerDinner.response"
+                    @clear-error="answers.answerDinner.setError(false)"
                 />
                 <radio-choices
                     labelText="I will attend the brunch on July 11"
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerBrunch.error"
                     v-model="answers.answerBrunch.response"
+                    @clear-error="answers.answerBrunch.setError(false)"
                 />
 
                 <radio-choices
@@ -89,6 +95,7 @@
                     :radio-options="['with the bus', 'on my own']"
                     :has-error="answers.answerTransportOut.error"
                     v-model="answers.answerTransportOut.response"
+                    @clear-error="answers.answerTransportOut.setError(false)"
                 />
 
                 <radio-choices
@@ -96,6 +103,7 @@
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerPortoAfter.error"
                     v-model="answers.answerPortoAfter.response"
+                    @clear-error="answers.answerPortoAfter.setError(false)"
                 />
 
                 <div class="label-and-text">
@@ -124,17 +132,7 @@ import emailjs from '@emailjs/browser'
 import HandDrawnButton from './HandDrawnButton.vue';
 import RadioChoices from './RadioChoices.vue';
 import FormLabel from './FormLabel.vue';
-
-class Answer {
-  constructor(required = true, initialValue = undefined) {
-    this.response = initialValue;
-    this.error = false;
-    this.required = required;
-  }
-  setError(error) {
-    this.error = error
-  }
-}
+import Answer from '../../Answer.js'
 
 class FormAnswers {
     constructor() {

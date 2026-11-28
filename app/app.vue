@@ -10,9 +10,10 @@
       <img class="transition-flowers" src="./assets/Flower_pattern_2.png">
 
       <guest-form/>
-      <img class="transition-flowers" src="./assets/Flower_pattern_2.png" style="margin-top: 50rem;">
+      <img class="transition-flowers" src="./assets/Flower_pattern_2.png">
 
-      TODO: bons plans
+      <tips-page/>
+      <img class="transition-flowers" src="./assets/Flower_pattern_2.png">
     </div>
 </template>
 

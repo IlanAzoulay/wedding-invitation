@@ -16,7 +16,7 @@
                 nous vous accueilleront jeudi en fin d'après midi pour un verre de bienvenue !
             </span>
         </div>
-        <img class="between-days" :src="flowersImg">
+        <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july9">
             <day-header
@@ -36,7 +36,7 @@
                 (il faudra simplement être sur place le vendredi en début d'après-midi).
             </span>
         </div>
-        <img class="between-days" :src="flowersImg">
+        <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july10">
             <day-header
@@ -52,7 +52,7 @@
                 S'en suivra un vin d'honneur, un diner, et une soirée !
             </span>
         </div>
-        <img class="between-days" :src="flowersImg">
+        <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july11">
             <day-header
@@ -70,7 +70,7 @@
                 PS: nous serons sur Porto vers 18h
             </span>
         </div>
-        <img class="between-days" :src="flowersImg">
+        <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july12">
             <day-header
@@ -132,19 +132,19 @@ export default {
     text-align: center;
     padding: 1rem;
 }
-.between-days {
-    width: 90%;
-    mix-blend-mode: multiply;
-    opacity: 40%;
-    padding: 1rem 0;
-}
 span {
     display: block;
-    font-family: 'Quicksand';
+    font-family: var(--main-font);
     font-weight: 300;
     font-size: small;
     padding: 0 2rem;
     text-align: justify;
     mix-blend-mode: multiply;
+}
+.flowers-minor-transition {
+    width: 90%;
+    mix-blend-mode: multiply;
+    opacity: 40%;
+    padding: 1rem 0;
 }
 </style>

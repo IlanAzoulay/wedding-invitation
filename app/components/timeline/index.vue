@@ -125,7 +125,7 @@ export default {
     opacity: 50%;
 }
 h1 {
-    font-family: 'Quicksand';
+    font-family: var(--main-font);
     font-weight: 700;
     font-size: x-large;
     display: flex;
@@ -147,7 +147,7 @@ h3 {
     font-size: medium;
 }
 span {
-    font-family: 'Quicksand';
+    font-family: var(--main-font);
     font-weight: 400;
 }
 </style>

@@ -64,7 +64,7 @@ export default {
     mix-blend-mode: multiply;
 }
 h3 {
-    font-family: "Quicksand";
+    font-family: var(--main-font);
     font-weight: 400;
     font-size: medium;
     text-align: center;

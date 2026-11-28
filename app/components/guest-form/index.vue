@@ -336,7 +336,7 @@ export default {
     text-align: center;
     justify-content: center;
 
-    font-family: "Quicksand";
+    font-family: var(--main-font);
     font-weight: 400;
     gap: calc(var(--notebook-line-height) + 1px);
 }
@@ -347,7 +347,7 @@ export default {
 }
 
 h1 {
-    font-family: 'Quicksand';
+    font-family: var(--main-font);
     font-weight: 700;
     font-size: x-large;
     padding-top: calc(var(--notebook-line-height) + 1px);

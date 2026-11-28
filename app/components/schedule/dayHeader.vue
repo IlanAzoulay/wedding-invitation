@@ -63,7 +63,7 @@ export default {
     padding: 0 0.25rem;
 }
 h1, h2, h3 {
-    font-family: 'Quicksand';
+    font-family: var(--main-font);
     mix-blend-mode: multiply;
 }
 h1 {

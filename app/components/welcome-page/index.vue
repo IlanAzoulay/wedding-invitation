@@ -2,12 +2,12 @@
     <div class="welcome-container">
         <div class="photo-container">
             <photo-frame
-                :imgSrc=couple1
+                :imgSrc=couple2
                 :sizePx=imageSizePx
                 :rotation=-imageRotation
             />
             <photo-frame
-                :imgSrc=couple2
+                :imgSrc=couple1
                 :sizePx=imageSizePx
                 :rotation=imageRotation
             />
@@ -25,12 +25,12 @@
 
         <div class="photo-container">
             <photo-frame
-                :imgSrc=couple4
+                :imgSrc=couple7
                 :sizePx=imageSizePx
                 :rotation=imageRotation
             />
             <photo-frame
-                :imgSrc=couple5
+                :imgSrc=couple4
                 :sizePx=imageSizePx
                 :rotation=-imageRotation
             />
@@ -55,6 +55,7 @@ import couple3 from '../../assets/Couple3.jpeg'
 import couple4 from '../../assets/Couple4.png'
 import couple5 from '../../assets/Couple5.png'
 import couple6 from '../../assets/Couple6.png'
+import couple7 from '../../assets/Couple7.png'
 
 export default {
     components: {
@@ -71,6 +72,7 @@ export default {
             couple4,
             couple5,
             couple6,
+            couple7
         }
     }
 }

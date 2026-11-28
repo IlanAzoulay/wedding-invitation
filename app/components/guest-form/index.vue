@@ -21,7 +21,12 @@
             <div class="torn-paper-content">
                 <h1>INVITATION</h1>
                 <div class="label-and-text">
-                    <label class="form-question" for="guestname">Name</label>
+                    <form-label
+                        class="form-question"
+                        label-text="Name"
+                        labelFor="guestname"
+                        :has-error="answers.answerName.error"
+                    />
                     <textarea
                         id="guestname"
                         v-model="answers.answerName.response"></textarea>
@@ -118,6 +123,7 @@
 import emailjs from '@emailjs/browser'
 import HandDrawnButton from './HandDrawnButton.vue';
 import RadioChoices from './RadioChoices.vue';
+import FormLabel from './FormLabel.vue';
 
 class Answer {
   constructor(required = true, initialValue = undefined) {
@@ -152,6 +158,7 @@ export default {
     components: {
         HandDrawnButton,
         RadioChoices,
+        FormLabel
     },
     setup() {
         const config = useRuntimeConfig()

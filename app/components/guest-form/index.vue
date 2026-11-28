@@ -27,7 +27,23 @@
                         v-model="answers.answerName.response"></textarea>
                 </div>
 
-                TODO: Plus ones <br>
+                <div class="name-field">
+                    <label class="form-question">I am coming with...</label>
+                    <div class="plus-ones-list">
+                        <div class="plus-one" v-for="(_, index) in answers.answerPlusOnes.response">
+                            <textarea
+                                class="plus-one-textarea"
+                                :id="`plusOne${index}`"
+                                :placeholder=getPlaceholderName(index)
+                                v-model="answers.answerPlusOnes[index]"></textarea>
+                            <div
+                                class="close-button"
+                                v-show="index > 0"
+                                v-on:click="removePlusOne(index)">X</div>
+                        </div>
+                    </div>
+                    <div v-on:click="addPlusOne" class="rectangle add-plus-one">+ someone else</div>
+                </div>
 
                 <radio-choices
                     labelText="I will be joining on..."
@@ -96,8 +112,8 @@ import HandDrawnButton from './HandDrawnButton.vue';
 import RadioChoices from './RadioChoices.vue';
 
 class Answer {
-  constructor(required = true) {
-    this.response = undefined;
+  constructor(required = true, initialValue = undefined) {
+    this.response = initialValue;
     this.error = false;
     this.required = required;
   }
@@ -109,7 +125,7 @@ class Answer {
 class FormAnswers {
     constructor() {
         this.answerName = new Answer();
-        this.answerPlusOnes = new Answer();
+        this.answerPlusOnes = new Answer(false, [""]);
 
         this.answerArrivalDate = new Answer();
         this.answerTransportIn = new Answer();
@@ -140,6 +156,15 @@ export default {
         sending: false,
         sent: false,
         success: undefined,
+        placeholderGuests: [
+            "Cristiano Ronaldo",
+            "Teddy Riner",
+            "Sylvester Stallone",
+            "Jean-Claude Van Damme",
+            "Arnold Schwarzenegger",
+            "Kylian Mbappé",
+            "Kim Jong-Un"
+        ]
       }
     },
     beforeMount() {
@@ -189,6 +214,19 @@ export default {
                 this.sent = true;
                 this.success = false;
             });
+        },
+        getPlaceholderName(index) {
+            if (index < this.placeholderGuests.length) {
+                console.log()
+                return "ex: " + this.placeholderGuests[index]
+            }
+            return ""
+        },
+        addPlusOne() {
+            this.answers.answerPlusOnes.response.push("")
+        },
+        removePlusOne(index) {
+            this.answers.answerPlusOnes.response.splice(index, 1)
         }
     }
 }
@@ -298,5 +336,26 @@ textarea:focus {
 }
 textarea::placeholder {
     color: rgba(0, 0, 0, 0.2);
+}
+.plus-ones-list {
+    display: flex;
+    flex-direction: column;
+}
+.plus-one {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.plus-one-textarea {
+    text-align: left;
+    padding-left: 10px;
+}
+.close-button {
+    border-color: darkgray;
+    cursor: pointer;
+}
+.add-plus-one {
+    border-color: darkgray;
+    cursor: pointer;
 }
 </style>

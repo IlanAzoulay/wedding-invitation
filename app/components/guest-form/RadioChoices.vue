@@ -8,11 +8,6 @@
             />
         </h3>
 
-        <!-- Inspi
-        https://www.getpapercss.com/docs/components/forms/
-        https://wiredjs.com/
-        -->
-
         <div class="choices-list">
             <div v-for="option in radioOptions" class="radio-choice">
                 <input type="radio" :id="`${uid}-${option}`" :value="option" v-model="picked" />

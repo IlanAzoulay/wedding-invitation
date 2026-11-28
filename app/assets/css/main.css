@@ -133,3 +133,8 @@ h1, h2, h3, span, text {
   right: 0;
   transform: rotate(-45deg) translateX(25%) translateY(75%);
 }
+
+.rectangle {
+  border: 2px solid;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}

@@ -20,14 +20,14 @@
             <!-- Everything happens here -->
             <div class="torn-paper-content">
                 <h1>INVITATION</h1>
-                <div class="name-field">
+                <div class="label-and-text">
                     <label class="form-question" for="guestname">Name</label>
                     <textarea
                         id="guestname"
                         v-model="answers.answerName.response"></textarea>
                 </div>
 
-                <div class="name-field">
+                <div class="label-and-text">
                     <label class="form-question">I am coming with...</label>
                     <div class="plus-ones-list">
                         <div class="plus-one" v-for="(_, index) in answers.answerPlusOnes.response">
@@ -35,6 +35,7 @@
                                 class="plus-one-textarea"
                                 :id="`plusOne${index}`"
                                 :placeholder=getPlaceholderName(index)
+                                :style="index > 0? 'margin-top: 1px;' : ''"
                                 v-model="answers.answerPlusOnes[index]"></textarea>
                             <div
                                 class="close-button"
@@ -92,14 +93,21 @@
                     v-model="answers.answerPortoAfter.response"
                 />
 
-                TODO: Additional notes <br>
+                <div class="label-and-text">
+                    <label class="form-question" for="additionalNotes">A message for us?</label>
+                    <textarea
+                        id="additionalNotes"
+                        class="additional-notes"
+                        v-on:input="adjustTextarea('additionalNotes')"
+                        v-model="answers.additionalNotes.response"></textarea>
+                </div>
 
                 <hand-drawn-button
                     :button-text="getButtonText()"
                     :loading="sending"
                     :disabled="sent && success"
                     @click="onSubmit"
-                    style="margin: 1rem 0;"
+                    style="margin-bottom: 1rem;"
                 />
             </div>
         </div>
@@ -159,6 +167,7 @@ export default {
         placeholderGuests: [
             "Cristiano Ronaldo",
             "Teddy Riner",
+            "Taylor Swift",
             "Sylvester Stallone",
             "Jean-Claude Van Damme",
             "Arnold Schwarzenegger",
@@ -227,6 +236,11 @@ export default {
         },
         removePlusOne(index) {
             this.answers.answerPlusOnes.response.splice(index, 1)
+        },
+        adjustTextarea(id) {
+            const area = document.getElementById(id)
+            area.style.height = 'auto';
+            area.style.height = `${area.scrollHeight}px`;
         }
     }
 }
@@ -328,10 +342,10 @@ textarea:focus {
     outline: none;
     border-color: var(--title-color);
 }
-.name-field {
+.label-and-text {
     width: 100%;
 }
-.name-field:focus-within label {
+.label-and-text:focus-within label {
     text-shadow: 0 0 0.6px currentColor
 }
 textarea::placeholder {
@@ -346,16 +360,37 @@ textarea::placeholder {
     flex-direction: row;
     gap: 10px;
 }
+.additional-notes {
+    min-height: calc(2 * (var(--notebook-line-height) + 1px));
+    height: calc(var(--notebook-line-height) + 1px);
+    overflow: hidden;
+    line-height: calc(var(--notebook-line-height) + 1px);
+    padding-top: 0;
+    border-radius: 255px 10px 225px / 5px 225px 5px 255px;
+    font-size: medium;
+}
 .plus-one-textarea {
     text-align: left;
     padding-left: 10px;
+    height: calc(var(--notebook-line-height) - 1px);
+    margin-bottom: 1px;
+    padding-top: 3px;
 }
 .close-button {
     border-color: darkgray;
     cursor: pointer;
+    mix-blend-mode: multiply;
 }
 .add-plus-one {
-    border-color: darkgray;
+    color: var(--title-color);
+    border-color: var(--title-color);
     cursor: pointer;
+    height: calc(var(--notebook-line-height) - 2px);
+    width: fit-content;
+    padding: 0px 14px;
+    box-shadow: 2px 2px 0px var(--title-color);
+    font-weight: 700;
+    mix-blend-mode: multiply;
+    opacity: 80%;
 }
 </style>

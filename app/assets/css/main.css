@@ -143,3 +143,37 @@ h1, h2, h3, span, text {
   border: 2px solid;
   border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
 }
+
+@media (prefers-color-scheme: dark) {
+  html {
+    background-color: #f5f0e8 !important;
+  }
+
+  :root {
+    --title-color: #1772b8c0 !important;
+    --main-color: #5B523C !important;
+    --notebook-blue: rgba(0, 97, 146, 0.25) !important;
+    --notebook-red: rgba(155, 0, 0, 0.25) !important;
+  }
+
+  body, h1, h2, h3, span, text, p {
+    color: revert !important;
+  }
+
+  .torn-paper-background {
+    background-color: #faf8ef !important;
+  }
+
+  .frame-white {
+    background-color: #f2f2f2 !important;
+  }
+
+  textarea {
+    color: #5B523C !important;
+    background-color: rgba(0, 0, 0, 0.035) !important;
+  }
+
+  textarea::placeholder {
+    color: rgba(0, 0, 0, 0.2) !important;
+  }
+}

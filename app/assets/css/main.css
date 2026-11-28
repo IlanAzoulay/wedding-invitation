@@ -8,6 +8,7 @@ button {
 }
 
 :root {
+  color-scheme: only light;
   /* --title-color: #585B3C;
   --main-color: #5B523C; */
   --title-color: #1772b8c0;

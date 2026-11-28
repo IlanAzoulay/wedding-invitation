@@ -56,6 +56,7 @@
                     labelText="I will be joining on..."
                     :radio-options="['July 8', 'July 9', 'July 10']"
                     :has-error="answers.answerArrivalDate.error"
+                    label-for="answerArrivalDate"
                     v-model="answers.answerArrivalDate.response"
                     @clear-error="answers.answerArrivalDate.setError(false)"
                 />
@@ -63,6 +64,7 @@
                     labelText="I will be there for the party in Porto on July 8: "
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerPortoBefore.error"
+                    label-for="answerPortoBefore"
                     v-model="answers.answerPortoBefore.response"
                     @clear-error="answers.answerPortoBefore.setError(false)"
                 />
@@ -71,6 +73,7 @@
                     labelText="I will come to the Quinta..."
                     :radio-options="['with the bus', 'on my own']"
                     :has-error="answers.answerTransportIn.error"
+                    label-for="answerTransportIn"
                     v-model="answers.answerTransportIn.response"
                     @clear-error="answers.answerTransportIn.setError(false)"
                 />
@@ -79,6 +82,7 @@
                     labelText="I will attend the dinner on July 10"
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerDinner.error"
+                    label-for="answerDinner"
                     v-model="answers.answerDinner.response"
                     @clear-error="answers.answerDinner.setError(false)"
                 />
@@ -86,6 +90,7 @@
                     labelText="I will attend the brunch on July 11"
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerBrunch.error"
+                    label-for="answerBrunch"
                     v-model="answers.answerBrunch.response"
                     @clear-error="answers.answerBrunch.setError(false)"
                 />
@@ -94,6 +99,7 @@
                     labelText="I will leave the Quinta..."
                     :radio-options="['with the bus', 'on my own']"
                     :has-error="answers.answerTransportOut.error"
+                    label-for="answerTransportOut"
                     v-model="answers.answerTransportOut.response"
                     @clear-error="answers.answerTransportOut.setError(false)"
                 />
@@ -102,6 +108,7 @@
                     labelText="I will be in Porto on July 12"
                     :radio-options="['Yes', 'No']"
                     :has-error="answers.answerPortoAfter.error"
+                    label-for="answerPortoAfter"
                     v-model="answers.answerPortoAfter.response"
                     @clear-error="answers.answerPortoAfter.setError(false)"
                 />

@@ -13,6 +13,9 @@ export default {
 </script>
 
 <style scoped>
+label {
+    color: var(--title-color);
+}
 .error {
     color: red;
 }

@@ -5,10 +5,11 @@
             <form-label
                 :label-text="labelText"
                 :has-error="hasError"
+                :label-for="labelFor"
             />
         </h3>
 
-        <div class="choices-list">
+        <div class="choices-list" :id="labelFor">
             <div v-for="option in radioOptions" class="radio-choice">
                 <input type="radio" :id="`${uid}-${option}`" :value="option" v-model="picked" />
                 <label :for="`${uid}-${option}`">{{option}}</label>
@@ -32,7 +33,8 @@ export default {
     props: {
         labelText: {type: String, required: true},
         radioOptions: {type: Array, required: true},
-        hasError: {type: Boolean, default: false}
+        hasError: {type: Boolean, default: false},
+        labelFor: {type: String, required: true}
     },
     emits: ['update:modelValue', 'clear-error'],
     watch: {

@@ -1,5 +1,5 @@
 <template>
-    <div class="tips-container">
+    <div class="tips-container" id="tips">
         <h1>LES BONS TUYAUX</h1>
         <h2>Porto</h2>
         <span>

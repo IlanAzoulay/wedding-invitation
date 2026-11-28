@@ -10,10 +10,11 @@
                 :optional=true
             />
             <span>
-                Un verre au bord de l'eau ça vous dit ?
-                Que ce soit au bord de la mer, ou du Douro,
-                pour ceux qui arriveront un peu plus tôt,
-                nous vous accueilleront jeudi en fin d'après midi pour un verre de bienvenue !
+                Vous aimeriez ne pas prendre la route dès votre aterrisage ? <br>
+                Tant mieux, nous avons déjà tout prévu ! <br>
+                Nous vous accueilleront dans la ville magnifique de Porto pour, après une petite option tourisme,
+                se retrouver tous au bord de la mer. <br>
+                Un bon verre de bienvenue en fin d'après-midi !
             </span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
@@ -28,12 +29,15 @@
                 :flip-rotation=true
             />
             <span>
-                Après une matinée de repos, nous vous proposons de partir tous ensemble en transport privatif.
-                Nous comptons une route d'1h30. Information importante :
-                Si vous ne pouvez pas venir le vendredi,
-                nous vous recommandons de louer une voiture ou de covoiturer entre vous afin de garder un maximum d'autonomie.
-                Si vous ne pouvez pas, pas de souci : nous organisons un bus pour vous emmener
-                (il faudra simplement être sur place le vendredi en début d'après-midi).
+                Après une matinée de repos, nous vous proposons de partir tous ensemble vers la Quinta en transport privatif.
+                Nous comptons une route d'1h30. <br>
+                <b>Information importante:</b> <br>
+                Nous organisons un bus dans l'après-midi pour vous y emmener tous ensembles. <br>
+                Vous pouvez bien sûr louer une voiture si vous le préférez, ou si vous atterrissez tard vendredi.
+                <br>
+                <br>
+                <b>N'oubliez pas de réserver un hotel autour de la Quinta !</b> <br>
+                Nous vous avons préparé une belle sélection <a href="#tips">juste ici</a>
             </span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
@@ -46,10 +50,10 @@
                 :photo2=imgPedraAlta7
             />
             <span>
-                Le jour J, le moment tant attendu, le climax de ce weekend.
-                Bref, le moment ou nous allons nous dire oui.
-                nous vous donnons rendez-vous dans l'après midi pour notre cérémonie.
-                S'en suivra un vin d'honneur, un diner, et une soirée !
+                <b>LE JOUR J</b>, le moment tant attendu, le summum de ce weekend. <br>
+                Bref, le moment ou nous allons nous dire oui ! <br>
+                Nous vous donnons rendez-vous dans l'après midi pour notre cérémonie. <br>
+                S'en suivra un vin d'honneur, un dîner, et une soirée !
             </span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
@@ -63,11 +67,10 @@
                 :flip-rotation=true
             />
             <span>
-                Quoi de mieux qu'un bon brunch pour clôturer ce week-end et se dire au revoir ?
-                rendez-vous en fin de matinée pour partager les derniers moments de ce week-end tous ensemble !
-                Prenons la route tous en ensemble dans l'après midi pour rejoindre Porto !
-                <br>
-                PS: nous serons sur Porto vers 18h
+                Se dire au revoir sera difficile. <br>
+                Se dire au revoir avec un Brunch à côté de piscine, ça sera moins difficile ! <br><br>
+                Rendez-vous donc en fin de matinée pour partager les derniers moments de ce week-end tous ensemble ! <br>
+                Plus tard dans l'après-midi, nous prendrons la route tous en ensemble pour revenir à Porto.
             </span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
@@ -80,7 +83,10 @@
                 :photo2=imgPorto2
                 :optional=true
             />
-            <span>blabla</span>
+            <span>
+                Ce jour-là, que du simple. <br>
+                Ce sera surtout beaucoup de repos, et profiter de Porto une dernière fois avant les départs !
+            </span>
         </div>
     </div>
 </template>
@@ -138,7 +144,7 @@ span {
     font-weight: 300;
     font-size: small;
     padding: 0 2rem;
-    text-align: justify;
+    text-align: center;
     mix-blend-mode: multiply;
 }
 .flowers-minor-transition {

@@ -36,7 +36,6 @@ html, body {
   background-attachment: scroll;
   background-position: center;
 
-  /* mix-blend-mode: multiply; */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -45,7 +44,6 @@ html, body {
 }
 
 .transition-flowers {
-  mix-blend-mode: multiply;
   opacity: 50%;
   width: 100%;
 }

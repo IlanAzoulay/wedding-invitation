@@ -64,7 +64,6 @@ export default {
 }
 h1, h2, h3 {
     font-family: var(--main-font);
-    /* mix-blend-mode: multiply; */
 }
 h1 {
     font-weight: 700;

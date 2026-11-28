@@ -45,7 +45,6 @@ span, text {
   color: var(--main-color)
 }
 h1, h2, h3, span, text {
-  mix-blend-mode: multiply;
   margin: 0;
   padding: 0;
   text-align: center;

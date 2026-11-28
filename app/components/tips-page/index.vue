@@ -126,7 +126,6 @@ export default {
 }
 .flowers-minor-transition {
     width: 70%;
-    mix-blend-mode: multiply;
     opacity: 20%;
     padding: 0.5rem 0;
 }

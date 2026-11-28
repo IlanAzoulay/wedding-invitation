@@ -327,7 +327,6 @@ export default {
     background-position: -25px 0;
     z-index: 1;
     pointer-events: none;
-    /* mix-blend-mode: multiply; */
 }
 
 .notebook-blue-lines {
@@ -342,14 +341,12 @@ export default {
     -webkit-mask-image: linear-gradient(to bottom, transparent var(--lines-start-y), black var(--lines-start-y));
     z-index: 1;
     pointer-events: none;
-    /* mix-blend-mode: multiply; */
 }
 
 .torn-paper-content {
     position: relative;
     z-index: 2;
     padding: 1px 10px 10px 20px;
-    /* mix-blend-mode: multiply; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -380,7 +377,6 @@ textarea {
     box-sizing: border-box;
     border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
     text-align: center;
-    /* mix-blend-mode: multiply; */
     position: relative;
     display: flex;
     flex-direction: column;
@@ -432,7 +428,6 @@ textarea::placeholder {
 .close-button {
     border-color: darkgray;
     cursor: pointer;
-    /* mix-blend-mode: multiply; */
 }
 .add-plus-one {
     color: var(--title-color);
@@ -443,7 +438,6 @@ textarea::placeholder {
     padding: 0px 14px;
     box-shadow: 2px 2px 0px var(--title-color);
     font-weight: 700;
-    /* mix-blend-mode: multiply; */
     opacity: 80%;
 }
 </style>

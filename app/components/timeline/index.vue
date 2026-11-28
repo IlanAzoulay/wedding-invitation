@@ -86,13 +86,11 @@ export default {
 }
 .rectangle-handdrawn {
     --rectangle-color: #1772b872;
-    /* color: var(--rectangle-color); */
     border: 3px solid var(--rectangle-color);
     box-sizing: border-box;
     border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
     text-align: center;
     padding: 12px 8px;
-    /* mix-blend-mode: multiply; */
     position: relative;
     display: flex;
     flex-direction: column;
@@ -122,7 +120,6 @@ export default {
 .icon-img {
     --size-timeline-icon: 70px;
     width: var(--size-timeline-icon);
-    mix-blend-mode: multiply;
     opacity: 50%;
 }
 h1 {
@@ -137,7 +134,6 @@ h1 {
     padding-bottom: 1.5rem;
 }
 .header-img {
-    mix-blend-mode: multiply;
     width: var(--size-timeline-star);
     opacity: 50%;
 }
@@ -151,5 +147,6 @@ h3 {
 span {
     font-family: var(--main-font);
     font-weight: 400;
+    color: var(--main-color);
 }
 </style>

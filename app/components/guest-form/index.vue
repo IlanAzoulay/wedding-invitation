@@ -24,11 +24,11 @@
                     <form-label
                         class="form-question"
                         label-text="Name"
-                        labelFor="guestname"
+                        labelFor="answerName"
                         :has-error="answers.answerName.error"
                     />
                     <textarea
-                        id="guestname"
+                        id="answerName"
                         v-on:input="answers.answerName.setError(false)"
                         v-model="answers.answerName.response"></textarea>
                 </div>
@@ -198,7 +198,7 @@ export default {
         },
         async onSubmit() {
             let has_error = false
-            for (let _answer of Object.values(this.answers)) {
+            for (let [_name, _answer] of Object.entries(this.answers)) {
                 if (_answer.required && !_answer.response) {
                     _answer.setError(true)
                     has_error = true
@@ -206,7 +206,10 @@ export default {
                     _answer.setError(false)
                 }
             }
-            if (has_error) { return }
+            if (has_error) {
+                this.scrollToHighestError()
+                return
+            }
 
             let emailContent = this.createMessage()
             this.sending = true;
@@ -281,6 +284,16 @@ export default {
             const area = document.getElementById(id)
             area.style.height = 'auto';
             area.style.height = `${area.scrollHeight}px`;
+        },
+        scrollToHighestError() {
+            const errorEls = Object.keys(this.answers)
+                .filter(_name => this.answers[_name].error)
+                .map(_name => document.getElementById(_name))
+                .filter(Boolean)
+            const topEl = errorEls.reduce((highest, el) =>
+                el.getBoundingClientRect().top < highest.getBoundingClientRect().top ? el : highest
+            , errorEls[0])
+            if (topEl) topEl.scrollIntoView({ behavior: 'smooth', block: 'center' })
         }
     }
 }

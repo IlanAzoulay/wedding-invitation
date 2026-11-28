@@ -10,7 +10,7 @@
                 :optional=true
             />
             <span>
-                Vous aimeriez ne pas prendre la route dès votre aterrisage ? <br>
+                Vous aimeriez ne pas prendre la route dès votre atterrisage ? <br>
                 Tant mieux, nous avons déjà tout prévu ! <br>
                 Nous vous accueilleront dans la ville magnifique de Porto pour, après une petite option tourisme,
                 se retrouver tous au bord de la mer. <br>
@@ -31,8 +31,8 @@
             <span>
                 Après une matinée de repos, nous vous proposons de partir tous ensemble vers la Quinta en transport privatif.
                 Nous comptons une route d'1h30. <br>
-                <b>Information importante:</b> <br>
-                Nous organisons un bus dans l'après-midi pour vous y emmener tous ensembles. <br>
+                <b>Information importante :</b> <br>
+                Nous organisons un bus dans l'après-midi pour vous y emmener en groupe. <br>
                 Vous pouvez bien sûr louer une voiture si vous le préférez, ou si vous atterrissez tard vendredi.
                 <br>
                 <br>
@@ -68,9 +68,9 @@
             />
             <span>
                 Se dire au revoir sera difficile. <br>
-                Se dire au revoir avec un Brunch à côté de piscine, ça sera moins difficile ! <br><br>
+                Se dire au revoir avec un Brunch à côté de la piscine, ça sera moins difficile ! <br><br>
                 Rendez-vous donc en fin de matinée pour partager les derniers moments de ce week-end tous ensemble ! <br>
-                Plus tard dans l'après-midi, nous prendrons la route tous en ensemble pour revenir à Porto.
+                Plus tard dans l'après-midi, nous prendrons la route pour revenir à Porto.
             </span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">

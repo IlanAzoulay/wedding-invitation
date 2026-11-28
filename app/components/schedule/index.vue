@@ -145,7 +145,7 @@ span {
     font-size: small;
     padding: 0 2rem;
     text-align: center;
-    mix-blend-mode: multiply;
+    /* mix-blend-mode: multiply; */
 }
 .flowers-minor-transition {
     width: 90%;

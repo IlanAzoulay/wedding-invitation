@@ -53,23 +53,25 @@ export default {
 <style scoped>
 .arrows-container {
     cursor: pointer;
-    mix-blend-mode: multiply;
+    /* mix-blend-mode: multiply; */
     padding-top: 1rem;
+    color: var(--title-color);
 }
 .arrows {
     display: flex;
     flex-direction: row;
     justify-content: center;
     gap: 1rem;
-    mix-blend-mode: multiply;
+    /* mix-blend-mode: multiply; */
 }
 h3 {
     font-family: var(--main-font);
+    color: var(--title-color);
     font-weight: 400;
     font-size: medium;
     text-align: center;
     padding-bottom: 12px;
-    mix-blend-mode: multiply;
+    /* mix-blend-mode: multiply; */
 }
 img {
     height: 40px;

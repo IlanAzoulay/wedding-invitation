@@ -36,7 +36,7 @@ html, body {
   background-attachment: scroll;
   background-position: center;
 
-  mix-blend-mode: multiply;
+  /* mix-blend-mode: multiply; */
   display: flex;
   flex-direction: column;
   align-items: center;

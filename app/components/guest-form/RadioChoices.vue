@@ -1,6 +1,5 @@
 <template>
     <div class="radio-container">
-
         <h3>
             <form-label
                 :label-text="labelText"
@@ -52,6 +51,7 @@ export default {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    line-height: calc(var(--notebook-line-height) + 1px);
 }
 .choices-list {
     display: flex;
@@ -66,9 +66,10 @@ input[type="radio"] {
 
 label {
     cursor: pointer;
-    padding: 2px 10px;
+    padding: 0 10px;
     opacity: 80%;
     position: relative;
+    font-size: medium;
 }
 
 input[type="radio"]:checked + label {

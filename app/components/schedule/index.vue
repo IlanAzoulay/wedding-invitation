@@ -3,90 +3,61 @@
 
         <div id="july8">
             <day-header
-                title="July 8th"
-                subtitle="Welcome to Porto!"
+                :title="$t('july 8 title')"
+                :subtitle="$t('july 8 subtitle')"
                 :photo1=imgPorto3
                 :photo2=imgPorto4
                 :optional=true
             />
-            <span>
-                Vous aimeriez ne pas prendre la route dès votre atterrisage ? <br>
-                Tant mieux, nous avons déjà tout prévu ! <br>
-                Nous vous accueilleront dans la ville magnifique de Porto pour, après une petite option tourisme,
-                se retrouver tous au bord de la mer. <br>
-                Un bon verre de bienvenue en fin d'après-midi !
-            </span>
+            <span v-html="$t('july 8 details')"></span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july9">
             <day-header
-                title="July 9th"
-                subtitle="Arrival in Lugar da Pedra Alta"
+                :title="$t('july 9 title')"
+                :subtitle="$t('july 9 subtitle')"
                 :photo1=imgPedraAlta1
                 :photo2=imgPedraAlta8
                 :optional=true
                 :flip-rotation=true
             />
-            <span>
-                Après une matinée de repos, nous vous proposons de partir tous ensemble vers la Quinta en transport privatif.
-                Nous comptons une route d'1h30. <br>
-                <b>Information importante :</b> <br>
-                Nous organisons un bus dans l'après-midi pour vous y emmener en groupe. <br>
-                Vous pouvez bien sûr louer une voiture si vous le préférez, ou si vous atterrissez tard vendredi.
-                <br>
-                <br>
-                <b>N'oubliez pas de réserver un hotel autour de la Quinta !</b> <br>
-                Nous vous avons préparé une belle sélection <a href="#tips">juste ici</a>
-            </span>
+            <span v-html="$t('july 9 details')"></span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july10">
             <day-header
-                title="July 10th"
-                subtitle="The Ceremony"
+                :title="$t('july 10 title')"
+                :subtitle="$t('july 10 subtitle')"
                 :photo1=imgPedraAlta6
                 :photo2=imgPedraAlta7
             />
-            <span>
-                <b>LE JOUR J</b>, le moment tant attendu, le summum de ce weekend. <br>
-                Bref, le moment ou nous allons nous dire oui ! <br>
-                Nous vous donnons rendez-vous dans l'après midi pour notre cérémonie. <br>
-                S'en suivra un vin d'honneur, un dîner, et une soirée !
-            </span>
+            <span v-html="$t('july 10 details')"></span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july11">
             <day-header
-                title="July 11th"
-                subtitle="The Day After"
+                :title="$t('july 11 title')"
+                :subtitle="$t('july 11 subtitle')"
                 :photo1=imgPedraAlta2
                 :photo2=imgPedraAlta3
                 :flip-rotation=true
             />
-            <span>
-                Se dire au revoir sera difficile. <br>
-                Se dire au revoir avec un Brunch à côté de la piscine, ça sera moins difficile ! <br><br>
-                Rendez-vous donc en fin de matinée pour partager les derniers moments de ce week-end tous ensemble ! <br>
-                Plus tard dans l'après-midi, nous prendrons la route pour revenir à Porto.
-            </span>
+            <span v-html="$t('july 11 details')"></span>
         </div>
         <img class="flowers-minor-transition" :src="flowersImg">
 
         <div id="july12">
             <day-header
-                title="July 12th"
-                subtitle="Chill day back in Porto"
+                :title="$t('july 12 title')"
+                :subtitle="$t('july 12 subtitle')"
                 :photo1=imgPorto1
                 :photo2=imgPorto2
                 :optional=true
             />
-            <span>
-                Ce jour-là, que du simple. <br>
-                Ce sera surtout beaucoup de repos, et profiter de Porto une dernière fois avant les départs !
-            </span>
+            <span v-html="$t('july 12 details')"></span>
         </div>
     </div>
 </template>
@@ -145,6 +116,7 @@ span {
     font-size: small;
     padding: 0 2rem;
     text-align: center;
+    white-space: pre-line;
 }
 .flowers-minor-transition {
     width: 90%;

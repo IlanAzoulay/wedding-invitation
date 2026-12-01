@@ -1,7 +1,7 @@
 <template>
     <h1 style="opacity: 90%;" id="timeline">
         <img class="header-img" src="../../assets/Icon_Calendar.png">
-        SUMMARY
+        {{ $t('summary').toUpperCase() }}
     </h1>
 
     <div class="timeline-grid">
@@ -9,37 +9,36 @@
         <img class="icon-img" :src=iconPorto>
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july8')">
             <img class="step-img step-circle" :src=circleImg>
-            <h3>8 July</h3>
-            Welcome party in Porto
+            <h3>{{ $t("july 8") }}</h3>
+            {{ $t("july 8 summary") }}
         </span>
 
         <img class="icon-img" :src=iconBus>
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july9')">
             <img class="step-img step-circle" :src=circleImg>
-            <h3>9 July</h3>
-            Road to the Quinta
+            <h3>{{ $t("july 9") }}</h3>
+            {{ $t("july 9 summary") }}
         </span>
 
         <img class="icon-img" :src=iconRings>
         <span class="rectangle-handdrawn main-rectangle" v-on:click="scrollTo('july10')">
             <img class="step-img step-star" :src=starImg>
-            <h3>10 July</h3>
-            The ceremony!
+            <h3>{{ $t("july 10") }}</h3>
+            {{ $t("july 10 summary") }}
         </span>
 
         <img class="icon-img" :src=iconQuinta>
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july11')">
             <img class="step-img step-circle" :src=circleImg>
-            <h3>11 July</h3>
-            Brunch at the Quinta,<br>
-            then back to Porto
+            <h3>{{ $t("july 11") }}</h3>
+            {{ $t("july 11 summary") }}
         </span>
 
         <img class="icon-img" :src=iconPorto>
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july12')">
             <img class="step-img step-circle" :src=circleImg>
-            <h3>12 July</h3>
-            Resting day in Porto
+            <h3>{{ $t("july 12") }}</h3>
+            {{ $t("july 12 summary") }}
         </span>
     </div>
 
@@ -148,5 +147,6 @@ span {
     font-family: var(--main-font);
     font-weight: 400;
     color: var(--main-color);
+    white-space: pre-line;
 }
 </style>

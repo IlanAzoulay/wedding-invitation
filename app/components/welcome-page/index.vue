@@ -43,24 +43,43 @@
 
         <scroll-arrows/>
 
+        <div class="langs">
+            <img class="lang-icon"
+                :class="locale === 'fr' ? 'lang-chosen' : 'lang-unchosen'"
+                :src="iconFr"
+                @click="setLocale('fr')">
+            <img
+                class="lang-icon"
+                :class="locale === 'en' ? 'lang-chosen' : 'lang-unchosen'"
+                :src="iconUk"
+                @click="setLocale('en')">
+        </div>
+
     </div>
 </template>
 
 <script>
 import PhotoFrame from '../PhotoFrame.vue';
 import ScrollArrows from './ScrollArrows.vue';
-import couple1 from '../../assets/Couple1.JPG'
-import couple2 from '../../assets/Couple2.JPG'
-import couple3 from '../../assets/Couple3.jpeg'
-import couple4 from '../../assets/Couple4.png'
-import couple5 from '../../assets/Couple5.png'
-import couple6 from '../../assets/Couple6.png'
-import couple7 from '../../assets/Couple7.png'
+import couple1 from '../../assets/Couple1.JPG';
+import couple2 from '../../assets/Couple2.JPG';
+import couple3 from '../../assets/Couple3.jpeg';
+import couple4 from '../../assets/Couple4.png';
+import couple5 from '../../assets/Couple5.png';
+import couple6 from '../../assets/Couple6.png';
+import couple7 from '../../assets/Couple7.png';
+
+import iconFr from '../../assets/iconFR.png';
+import iconUk from '../../assets/iconUK.png';
 
 export default {
     components: {
         PhotoFrame,
         ScrollArrows
+    },
+    setup() {
+        const { locale, setLocale } = useI18n();
+        return { locale, setLocale };
     },
     data() {
         return {
@@ -72,7 +91,9 @@ export default {
             couple4,
             couple5,
             couple6,
-            couple7
+            couple7,
+            iconFr,
+            iconUk
         }
     }
 }
@@ -84,7 +105,8 @@ export default {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top: 1rem;
+    padding-top: 4rem;
+    position: relative;
 }
 .text-container {
     display: flex;
@@ -101,5 +123,23 @@ h1 {
     text-align: center;
     font-size: 5rem;
     opacity: 70%;
+}
+.langs {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top: 0;
+    right: 1rem;
+    gap: 0.75rem;
+}
+.lang-icon {
+    height: 3rem;
+    cursor: pointer;
+}
+.lang-chosen {
+    opacity: 85%;
+}
+.lang-unchosen {
+    opacity: 40%;
 }
 </style>

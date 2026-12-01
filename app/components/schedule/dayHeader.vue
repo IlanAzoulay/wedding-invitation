@@ -11,7 +11,7 @@
         <div class="slot text-slot">
             <h1>{{ title }}</h1>
             <h3 v-show="optional">(optional)</h3>
-            <h2>{{ subtitle }}</h2>
+            <h2 v-html="subtitle"></h2>
         </div>
 
         <div class="slot">
@@ -28,7 +28,7 @@
 export default {
     props: {
         title: {type: String, required: true},
-        subtitle: {type: String, required: true},
+        subtitle: {type: String, default: ''},
         photo1: {type: String, required: true},
         photo2: {type: String, required: true},
         optional: {type: Boolean, default: false},

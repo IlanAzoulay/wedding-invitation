@@ -304,6 +304,12 @@ export default {
     display: inline-block;
     width: 100%;
 }
+/* Computer */
+@media (min-width: 768px) {
+    .torn-paper-grandparent {
+        width: var(--computer-width);
+    }
+}
 
 .torn-paper-container {
     position: relative;

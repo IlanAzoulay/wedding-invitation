@@ -86,6 +86,13 @@ export default {
     width: calc(100% - 4rem);  /* because margin is not working */
     padding-bottom: 2rem;
 }
+/* Computer */
+@media (min-width: 768px) {
+    .timeline-grid {
+        width: var(--computer-width);
+    }
+}
+
 .rectangle-handdrawn {
     --rectangle-color: #1772b872;
     border: 3px solid var(--rectangle-color);

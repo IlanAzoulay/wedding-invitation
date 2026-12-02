@@ -119,6 +119,12 @@ export default {
     font-family: var(--main-font);
     padding: 0 1rem;
 }
+/* Computer */
+@media (min-width: 768px) {
+    .tips-container {
+        width: var(--computer-width);
+    }
+}
 .flowers-minor-transition {
     width: 70%;
     opacity: 20%;

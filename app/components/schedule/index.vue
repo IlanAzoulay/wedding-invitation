@@ -123,4 +123,10 @@ span {
     opacity: 40%;
     padding: 1rem 0;
 }
+/* Computer */
+@media (min-width: 768px) {
+    .schedule-container {
+        width: var(--computer-width);
+    }
+}
 </style>

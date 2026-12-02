@@ -47,4 +47,10 @@ html, body {
   opacity: 50%;
   width: 100%;
 }
+/* Computer */
+@media (min-width: 768px) {
+    .transition-flowers {
+        width: var(--computer-width);
+    }
+}
 </style>

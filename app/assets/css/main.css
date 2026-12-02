@@ -33,6 +33,7 @@ button {
   --size-timeline-circle: 20px;
 
   --notebook-line-height: 27px;
+  --computer-width: 26rem;
 
   color: var(--main-color);
 }

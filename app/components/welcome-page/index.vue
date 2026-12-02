@@ -147,6 +147,12 @@ h3 {
     right: 1rem;
     gap: 0.75rem;
 }
+/* Computer */
+@media (min-width: 768px) {
+    .langs {
+        right: calc(50% - 0.5 * var(--computer-width));
+    }
+}
 .lang-icon {
     height: 3rem;
     cursor: pointer;

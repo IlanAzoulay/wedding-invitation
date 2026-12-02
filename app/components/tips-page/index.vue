@@ -1,9 +1,9 @@
 <template>
     <div class="tips-container" id="tips">
-        <h1>LES BONS TUYAUX</h1>
+        <h1>{{$t("tips title")}}</h1>
         <h2>Porto</h2>
         <span>
-            There are a ton of great hotels in Porto, but here is a good selection:
+            {{$t("porto tips")}}
         </span>
         <individual-hotel
             v-for="hotel in hotelsPorto" :key="hotel"
@@ -13,13 +13,8 @@
         />
 
         <img class="flowers-minor-transition" :src="flowersImg">
-        <h2>Near the Quinta</h2>
-        <span>
-            The closest big city near the Quinta is called Viseu.<br>
-            The closest towns are Melo and Gouveia.<br>
-            You will find great rural places all around.<br>
-            All taxis in the area are notified of the event and will be available for the night of July 10th.
-        </span>
+        <h2>{{ $t('quinta tips title') }}</h2>
+        <span v-html="$t('quinta tips')"></span>
         <individual-hotel
             v-for="hotel in hotelsGouveia" :key="hotel"
             :imgSrc=hotel.img

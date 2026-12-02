@@ -10,7 +10,7 @@
 
         <div class="slot text-slot">
             <h1>{{ title }}</h1>
-            <h3 v-show="optional">(optional)</h3>
+            <h3 v-show="optional">({{$t('optional')}})</h3>
             <h2 v-html="subtitle"></h2>
         </div>
 

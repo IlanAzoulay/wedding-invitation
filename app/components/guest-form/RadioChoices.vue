@@ -11,7 +11,7 @@
         <div class="choices-list" :id="labelFor">
             <div v-for="option in radioOptions" class="radio-choice">
                 <input type="radio" :id="`${uid}-${option}`" :value="option" v-model="picked" />
-                <label :for="`${uid}-${option}`">{{option}}</label>
+                <label :for="`${uid}-${option}`" style="font-size: small;">{{option}}</label>
             </div>
         </div>
     </div>
@@ -23,10 +23,12 @@ export default {
     components: {
         FormLabel
     },
+    setup() {
+        return { uid: useId() }
+    },
     data() {
       return {
         picked: '',
-        uid: Math.random().toString(36).slice(2)
       }
     },
     props: {
@@ -57,7 +59,7 @@ export default {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 1rem;
+    gap: 0.5rem;
 }
 
 input[type="radio"] {
@@ -69,7 +71,6 @@ label {
     padding: 0 10px;
     opacity: 80%;
     position: relative;
-    font-size: medium;
 }
 
 input[type="radio"]:checked + label {
@@ -88,6 +89,7 @@ input[type="radio"]:checked + label::after {
 }
 .radio-choice {
     cursor: pointer;
+    white-space: nowrap;
 }
 h3 {
     font-weight: 400;

@@ -15,6 +15,7 @@ export default {
 <style scoped>
 label {
     color: var(--title-color);
+    font-size: medium;
 }
 .error {
     color: red;

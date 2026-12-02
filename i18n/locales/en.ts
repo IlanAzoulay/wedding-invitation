@@ -30,24 +30,57 @@ export default {
         we will welcome you to the magnificent city of Porto to all meet up by the sea,
         over a nice welcome drink in the late afternoon!`,
     "july 9 details": `
-        After a relaxing morning, we invite you to head off all together in the early afternoon to the Quinta via private transport. The drive will take about 1.5 hours (ou an hour and a half).
+        After a relaxing morning, we invite you to head off all together in the early afternoon to the Quinta via private transport.
+        The drive will take about 1.5 hours.
         <br><b>Important information:</b><br>
-        We are organizing a private bus in the afternoon to take you there as a group.
-        Of course, you are welcome to rent a car if you prefer, or if you land late on Friday or on Saturday morning.
-
-        Don't forget to book a hotel near the Quinta!
+        We are organizing a private bus in the afternoon to take you there as a group.<br>
+        Of course, you are welcome to rent a car if you prefer, or if you land late on Friday or on Saturday morning.<br>
+        <br>
+        Don't forget to book a hotel near the Quinta!<br>
         We have put together a lovely selection <a href="#tips">right here</a>`,
     "july 10 details": `
-        <b>THE BIG DAY</b>, the long-awaited moment, the highlight of this weekend : the moment we say "I do"!
-        We invite you to join us in the afternoon for our ceremony.
-        This will be followed by a cocktail reception, dinner, and a party!`,
+        <b>THE BIG DAY</b>, the long-awaited moment, the highlight of this weekend: the moment we say "I do"!<br>
+        We invite you to join us in the afternoon for our ceremony.<br>
+        This will be followed by a cocktail reception, dinner, and a party!<br>
+        <br>
+        When: 4:00PM<br>
+        Where: <a href='https://www.lugardapedraalta.com/' target='_blank'>Lugar da Pedra Alta</a>`,
     "july 11 details": `
         Saying goodbye will be tough...<br>
-        Saying goodbye over a poolside brunch will be much easier!<br>
+        Saying goodbye over a poolside brunch will be much easier!<br><br>
         Join us in the late morning to share the final moments of this weekend all together, before hitting the road back to Porto later in the afternoon. We will be back in Porto around 6:00 PM (ou 18:00), so you will have plenty of time to catch evening flights!`,
     "july 12 details": `
         On this day, we're keeping things simple.<br>
         It will mostly be about plenty of rest, and enjoying Porto one last time before everyone heads home!`,
 
+    "name": "Name",
+    "plus one": "I am coming with...",
+    "extra plus one": "someone else",
+    "yes": "Yes",
+    "no": "No",
+    "yes bus": "with the bus",
+    "no bus": "on my own",
 
+    "question arrival": "I will be joining on...",
+    "transport in": "I will come to the Quinta...",
+    "transport out": "I will leave the Quinta...",
+    "porto before": "I will be there for the party in Porto on July 8: ",
+    "question dinner": "I will attend the dinner on July 10",
+    "question brunch": "I will attend the brunch on July 11",
+    "porto after": "I will be in Porto on July 12",
+
+    "additional notes": "A message for us?",
+
+    "submit before": "Submit",
+    "submit during": "Submitting...",
+    "submit after": "Thank you!",
+
+    "tips title": "GOOD TO KNOW",
+    "porto tips": "There are a ton of great hotels in Porto, but here is a good selection:",
+    "quinta tips title": "Near the Quinta",
+    "quinta tips": `
+        The closest big city near the Quinta is called Viseu.<br>
+        The closest towns are Melo and Gouveia.<br>
+        You will find great rural places all around.<br>
+        All taxis in the area are notified of the event and will be available for the night of July 10th.`
 }

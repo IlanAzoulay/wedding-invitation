@@ -116,7 +116,7 @@ span {
     font-size: small;
     padding: 0 2rem;
     text-align: center;
-    white-space: pre-line;
+    white-space: normal;
 }
 .flowers-minor-transition {
     width: 90%;

@@ -49,6 +49,9 @@ h1, h2, h3, span, text {
   padding: 0;
   text-align: center;
 }
+a {
+  font-style: italic;
+}
 .form-question {
   color: var(--title-color);
   font-family: "Quicksand";

@@ -23,7 +23,7 @@
                 <div class="label-and-text">
                     <form-label
                         class="form-question"
-                        label-text="Name"
+                        :label-text="$t('name')"
                         labelFor="answerName"
                         :has-error="answers.answerName.error"
                     />
@@ -34,7 +34,7 @@
                 </div>
 
                 <div class="label-and-text">
-                    <label class="form-question">I am coming with...</label>
+                    <label class="form-question">{{$t('plus one')}}</label>
                     <div class="plus-ones-list">
                         <div class="plus-one" v-for="(_, index) in answers.answerPlusOnes.response" :key="index">
                             <textarea
@@ -49,20 +49,20 @@
                                 v-on:click="removePlusOne(index)">X</div>
                         </div>
                     </div>
-                    <div v-on:click="addPlusOne" class="rectangle add-plus-one">+ someone else</div>
+                    <div v-on:click="addPlusOne" class="rectangle add-plus-one">+ {{$t('extra plus one')}}</div>
                 </div>
 
                 <radio-choices
-                    labelText="I will be joining on..."
-                    :radio-options="['July 8', 'July 9', 'July 10']"
+                    :labelText="$t('question arrival')"
+                    :radio-options="[$t('july 8'), $t('july 9'), $t('july 10')]"
                     :has-error="answers.answerArrivalDate.error"
                     label-for="answerArrivalDate"
                     v-model="answers.answerArrivalDate.response"
                     @clear-error="answers.answerArrivalDate.setError(false)"
                 />
                 <radio-choices
-                    labelText="I will be there for the party in Porto on July 8: "
-                    :radio-options="['Yes', 'No']"
+                    :labelText="$t('porto before')"
+                    :radio-options="[$t('yes'), $t('No')]"
                     :has-error="answers.answerPortoBefore.error"
                     label-for="answerPortoBefore"
                     v-model="answers.answerPortoBefore.response"
@@ -70,8 +70,8 @@
                 />
 
                 <radio-choices
-                    labelText="I will come to the Quinta..."
-                    :radio-options="['with the bus', 'on my own']"
+                    :labelText="$t('transport in')"
+                    :radio-options="[$t('yes bus'), $t('no bus')]"
                     :has-error="answers.answerTransportIn.error"
                     label-for="answerTransportIn"
                     v-model="answers.answerTransportIn.response"
@@ -79,16 +79,16 @@
                 />
 
                 <radio-choices
-                    labelText="I will attend the dinner on July 10"
-                    :radio-options="['Yes', 'No']"
+                    :labelText="$t('question dinner')"
+                    :radio-options="[$t('yes'), $t('No')]"
                     :has-error="answers.answerDinner.error"
                     label-for="answerDinner"
                     v-model="answers.answerDinner.response"
                     @clear-error="answers.answerDinner.setError(false)"
                 />
                 <radio-choices
-                    labelText="I will attend the brunch on July 11"
-                    :radio-options="['Yes', 'No']"
+                    :labelText="$t('question brunch')"
+                    :radio-options="[$t('yes'), $t('No')]"
                     :has-error="answers.answerBrunch.error"
                     label-for="answerBrunch"
                     v-model="answers.answerBrunch.response"
@@ -96,8 +96,8 @@
                 />
 
                 <radio-choices
-                    labelText="I will leave the Quinta..."
-                    :radio-options="['with the bus', 'on my own']"
+                    :labelText="$t('transport out')"
+                    :radio-options="[$t('yes bus'), $t('no bus')]"
                     :has-error="answers.answerTransportOut.error"
                     label-for="answerTransportOut"
                     v-model="answers.answerTransportOut.response"
@@ -105,8 +105,8 @@
                 />
 
                 <radio-choices
-                    labelText="I will be in Porto on July 12"
-                    :radio-options="['Yes', 'No']"
+                    :labelText="$t('porto after')"
+                    :radio-options="[$t('yes'), $t('No')]"
                     :has-error="answers.answerPortoAfter.error"
                     label-for="answerPortoAfter"
                     v-model="answers.answerPortoAfter.response"
@@ -114,7 +114,7 @@
                 />
 
                 <div class="label-and-text">
-                    <label class="form-question" for="additionalNotes">A message for us?</label>
+                    <label class="form-question" for="additionalNotes">{{$t('additional notes')}}</label>
                     <textarea
                         id="additionalNotes"
                         class="additional-notes"
@@ -192,9 +192,9 @@ export default {
     },
     methods: {
         getButtonText() {
-            if (this.sent && this.success) { return "Thank you!"; }
-            if (this.sending) { return "Submitting..."; }
-            return "Submit";
+            if (this.sent && this.success) { return this.$t("submit after"); }
+            if (this.sending) { return this.$t("submit during"); }
+            return this.$t("submit before");
         },
         async onSubmit() {
             let has_error = false
@@ -341,6 +341,7 @@ export default {
     -webkit-mask-image: linear-gradient(to bottom, transparent var(--lines-start-y), black var(--lines-start-y));
     z-index: 1;
     pointer-events: none;
+    opacity: 50%;
 }
 
 .torn-paper-content {
@@ -391,6 +392,9 @@ textarea:focus {
     outline: none;
     border-color: var(--title-color);
 }
+label {
+    font-size: medium;
+}
 .label-and-text {
     width: 100%;
 }
@@ -399,6 +403,7 @@ textarea:focus {
 }
 textarea::placeholder {
     color: rgba(0, 0, 0, 0.2);
+    font-size: medium;
 }
 .plus-ones-list {
     display: flex;
@@ -439,5 +444,6 @@ textarea::placeholder {
     box-shadow: 2px 2px 0px var(--title-color);
     font-weight: 700;
     opacity: 80%;
+    font-size: small;
 }
 </style>

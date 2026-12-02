@@ -104,6 +104,7 @@ export default {
     display: flex;
     flex-direction: column;
     width: 100%;
+    cursor: pointer;
 }
 .main-rectangle {
     font-weight: 700;

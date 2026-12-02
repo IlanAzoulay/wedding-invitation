@@ -1,4 +1,7 @@
 export default {
+    "invite subtitle": "vous invitent à leur mariage",
+    "date": "le <b>Samedi 10 juillet 2027</b>",
+
     "summary": "résumé",
     "july 8": "8 Juillet",
     "july 9": "9 Juillet",
@@ -48,8 +51,9 @@ export default {
     "july 11 details": `
         Se dire au revoir sera difficile...<br>
         Se dire au revoir autour d'un brunch au bord de la piscine, ça le sera beaucoup moins !<br><br>
-        Rendez-vous donc en fin de matinée pour partager tous ensemble les derniers moments de ce week-end, avant de reprendre la route vers Porto plus tard dans l'après-midi.<br>
-        Nous serons de retour vers 18h  à Porto, vous avez la possibilité de prendre les vols du soir !`,
+        Rendez-vous donc en fin de matinée pour partager tous ensemble les derniers moments de ce week-end,
+        avant de reprendre la route vers Porto plus tard dans l'après-midi.<br>
+        Nous serons de retour vers 18h  à Porto, vous avez la possibilité de prendre les vols, trains ou bus du soir !`,
     "july 12 details": `
         Ce jour-là, que du simple.<br>
         Ce sera surtout beaucoup de repos, et profiter de Porto une dernière fois avant les départs !`,
@@ -83,5 +87,7 @@ export default {
         La grande ville la plus proche de la Quinta s'appelle Viseu.<br>
         Les villages les plus proches sont Melo et Gouveia.<br>
         Vous trouverez de superbes hébergements ruraux tout autour.<br>
-        Tous les taxis de la région sont prévenus de l'événement et seront disponibles pour le week-end !`
+        Tous les taxis de la région sont prévenus de l'événement et seront disponibles pour le week-end !`,
+    "cta scroll": "découvrir le programme"
+
 }

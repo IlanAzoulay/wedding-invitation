@@ -10,35 +10,38 @@
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july8')">
             <img class="step-img step-circle" :src=circleImg>
             <h3>{{ $t("july 8") }}</h3>
-            {{ $t("july 8 summary") }}
+            <div class="optional">(optional)</div>
+            <div class="day-title">{{ $t("july 8 summary") }}</div>
         </span>
 
         <img class="icon-img" :src=iconBus>
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july9')">
             <img class="step-img step-circle" :src=circleImg>
             <h3>{{ $t("july 9") }}</h3>
-            {{ $t("july 9 summary") }}
+            <div class="optional">(optional)</div>
+            <div class="day-title">{{ $t("july 9 summary") }}</div>
         </span>
 
         <img class="icon-img" :src=iconRings>
         <span class="rectangle-handdrawn main-rectangle" v-on:click="scrollTo('july10')">
             <img class="step-img step-star" :src=starImg>
             <h3>{{ $t("july 10") }}</h3>
-            {{ $t("july 10 summary") }}
+            <div class="day-title">{{ $t("july 10 summary") }}</div>
         </span>
 
         <img class="icon-img" :src=iconQuinta>
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july11')">
             <img class="step-img step-circle" :src=circleImg>
             <h3>{{ $t("july 11") }}</h3>
-            {{ $t("july 11 summary") }}
+            <div class="day-title">{{ $t("july 11 summary") }}</div>
         </span>
 
         <img class="icon-img" :src=iconPorto>
         <span class="rectangle-handdrawn" v-on:click="scrollTo('july12')">
             <img class="step-img step-circle" :src=circleImg>
             <h3>{{ $t("july 12") }}</h3>
-            {{ $t("july 12 summary") }}
+            <div class="optional">(optional)</div>
+            <div class="day-title">{{ $t("july 12 summary") }}</div>
         </span>
     </div>
 
@@ -93,7 +96,6 @@ export default {
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 6px;
     width: 100%;
 }
 .main-rectangle {
@@ -148,5 +150,14 @@ span {
     font-weight: 400;
     color: var(--main-color);
     white-space: pre-line;
+}
+.optional {
+    font-size: x-small;
+    font-weight: 300;
+    opacity: 50%;
+    padding-top: 2px;
+}
+.day-title {
+    padding-top: 4px;
 }
 </style>

@@ -19,8 +19,7 @@ button {
   --main-color: #5B523C;
 
 
-  --script-font: 'Italianno';
-  --title-font: 'Gagalin';
+  --script-font: 'Berthaleya';
   --main-font: 'Quicksand';
 
   --font-weight-light: 300;
@@ -60,15 +59,6 @@ a {
 }
 
 @font-face {
-  font-family: 'Italianno';
-  src: url('../fonts/italianno.regular.ttf');
-}
-@font-face {
-  font-family: 'Gagalin';
-  src: url('../fonts/Gagalin-Regular.otf');
-}
-
-@font-face {
   font-family: 'Quicksand';
   src: url('../fonts/Quicksand_Light.otf') format('opentype');
   font-weight: 300;
@@ -103,6 +93,10 @@ a {
   src: url('../fonts/Quicksand_Bold_Oblique.otf') format('opentype');
   font-weight: 700;
   font-style: oblique;
+}
+@font-face {
+  font-family: 'Berthaleya';
+  src: url('../fonts/Berthaleya Ferbonitze.ttf');
 }
 
 .tape {

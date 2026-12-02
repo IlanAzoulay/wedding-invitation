@@ -19,8 +19,9 @@
         </div>
 
         <div class="text-container">
-            <h1>April & Ilan</h1>
-            <h2>Insert more text about you're invited blablabla</h2>
+            <h1>April &Ilan</h1>
+            <h3>{{ $t("invite subtitle") }}</h3>
+            <h2 v-html="$t('date')"></h2>
         </div>
 
         <div class="photo-container">
@@ -111,7 +112,7 @@ export default {
 .text-container {
     display: flex;
     flex-direction: column;
-    padding: 1rem 0;
+    padding: 2rem 0;
 }
 .photo-container {
     display: flex;
@@ -121,8 +122,22 @@ export default {
 h1 {
     font-family: var(--script-font);
     text-align: center;
-    font-size: 5rem;
-    opacity: 70%;
+    font-size: 4.5rem;
+    color: steelblue;
+    opacity: 60%;
+    margin-bottom: 0;
+}
+h2, h3 {
+    font-family: var(--main-font);
+    font-weight: 400;
+}
+h2 {
+    font-size: large;
+    padding-top: 4px;
+}
+h3 {
+    font-size: small;
+    margin-top: -1.5rem;
 }
 .langs {
     display: flex;

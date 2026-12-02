@@ -1,7 +1,7 @@
 <template>
     <div class="arrows-container" v-on:click="scrollTo('timeline')" :style="`opacity: ${opacity};`" >
         <h3>
-            scroll down
+            ↓ {{$t('cta scroll')}} ↓
         </h3>
         <div class="arrows">
             <img v-for="i in 2" :key="i" :src="arrow">
@@ -17,7 +17,7 @@ export default {
         return {
             arrow,
             maxOpacity: 0.5,
-            opacity: 0.5,
+            opacity: 0.8,
             maxScroll: 500
         }
     },
@@ -55,6 +55,7 @@ export default {
     cursor: pointer;
     padding-top: 1rem;
     color: var(--title-color);
+    margin-top: 1rem;
 }
 .arrows {
     display: flex;

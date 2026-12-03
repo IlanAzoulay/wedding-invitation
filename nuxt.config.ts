@@ -23,7 +23,12 @@ export default defineNuxtConfig({
   app: {
     head: {
       meta: [
-        { name: 'color-scheme', content: 'only light' }
+        { name: 'color-scheme', content: 'only light' },
+        { property: 'og:image', content: 'https://april-et-ilan.com/preview.jpg' },
+        { property: 'og:title', content: 'April & Ilan - Wedding' },
+        { property: 'og:description', content: 'You are invited!' },
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:image', content: 'https://april-et-ilan.com/preview.jpg' },
       ]
     }
   },

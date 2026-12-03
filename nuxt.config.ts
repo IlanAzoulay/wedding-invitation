@@ -3,7 +3,7 @@
 export default defineNuxtConfig({
   modules: ['@nuxtjs/i18n'],
   compatibilityDate: '2025-07-15',
-  devtools: { enabled: true },
+  devtools: { enabled: false },
   css: ['~/assets/css/main.css'],
   runtimeConfig: {
     public: {
